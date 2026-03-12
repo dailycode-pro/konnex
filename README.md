@@ -64,7 +64,7 @@ kotlin {
 
 ```kotlin
 dependencies {
-    implementation("pro.dailycode:konnex:1.1.0")
+    implementation("pro.dailycode:konnex:1.1.1")
 }
 ```
 
