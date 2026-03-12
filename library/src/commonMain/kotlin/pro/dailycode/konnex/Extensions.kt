@@ -141,3 +141,7 @@ public fun KonneX.isHttpReachable(): Flow<Boolean> =
  */
 public val KonneX.currentStatus: ConnectivityStatus
     get() = statusFlow.value
+
+
+public suspend fun KonneX.awaitResolvedStatus(): ConnectivityStatus =
+    statusFlow.first { it !is ConnectivityStatus.Determining }
